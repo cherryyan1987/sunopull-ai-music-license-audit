@@ -2,6 +2,8 @@
 
 > **Release: `v1.0.0` (2026-12-28) — Technical Report `SR-2026-02`**  
 > Companion repository for *Commercial Licensing Compliance and Weight Provenance in Open-Source AI Music Models: A Reproducible Audit Benchmark (2026)*.  
+> **Zenodo Permanent DOI (v1.0.0):** [`10.5281/zenodo.25704186`](https://doi.org/10.5281/zenodo.25704186) ([Record](https://zenodo.org/records/25704186)) · **Concept DOI:** [`10.5281/zenodo.25704185`](https://doi.org/10.5281/zenodo.25704185)  
+> **Dataset Mirrors:** [Hugging Face](https://huggingface.co/datasets/cherryyan/sunopull-ai-music-license-audit) · [Kaggle](https://www.kaggle.com/datasets/sunopullresearch/sunopull-ai-music-license-audit-benchmark-2026)  
 > **Author / Affiliation:** SunoPull Research (`Cherry Yan`, ORCID [`0009-0009-9104-2751`](https://orcid.org/0009-0009-9104-2751)) · [`https://sunopull.com/about`](https://sunopull.com/about) · `support@sunopull.com`
 
 ---
@@ -67,7 +69,8 @@ Requires Python `>= 3.9` (standard library only).
   year        = {2026},
   month       = dec,
   institution = {SunoPull Research},
-  url         = {https://github.com/cherryyan1987/sunopull-ai-music-license-audit},
+  doi         = {10.5281/zenodo.25704186},
+  url         = {https://doi.org/10.5281/zenodo.25704186},
   note        = {Technical Report SR-2026-02 (v1.0.0); https://sunopull.com/about; ORCID: 0009-0009-9104-2751}
 }
 ```

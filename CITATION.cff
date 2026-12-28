@@ -4,6 +4,7 @@ type: dataset
 title: "Open AI Music Model License and Weight-Provenance Audit Benchmark (2026)"
 version: "1.0.0"
 date-released: "2026-12-28"
+doi: "10.5281/zenodo.25704186"
 abstract: >-
   A dated, hashed, re-runnable audit of 14 open-source music generation,
   separation, restoration, enhancement, and singing-voice systems, first-hand
@@ -31,6 +32,18 @@ license:
 url: "https://sunopull.com/about"
 repository-code: "https://github.com/cherryyan1987/sunopull-ai-music-license-audit"
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25704186"
+    description: "Zenodo v1.0.0 permanent DataCite DOI"
+  - type: doi
+    value: "10.5281/zenodo.25704185"
+    description: "Zenodo Concept DOI (all versions)"
+  - type: url
+    value: "https://huggingface.co/datasets/cherryyan/sunopull-ai-music-license-audit"
+    description: "Hugging Face dataset mirror"
+  - type: url
+    value: "https://www.kaggle.com/datasets/sunopullresearch/sunopull-ai-music-license-audit-benchmark-2026"
+    description: "Kaggle dataset mirror"
   - type: url
     value: "https://sunopull.com/about"
     description: "Research summary page (series landing)"
@@ -53,4 +66,5 @@ preferred-citation:
   month: 12
   institution:
     name: "SunoPull Research"
-  url: "https://github.com/cherryyan1987/sunopull-ai-music-license-audit"
+  doi: "10.5281/zenodo.25704186"
+  url: "https://doi.org/10.5281/zenodo.25704186"
