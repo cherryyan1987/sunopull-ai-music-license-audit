@@ -1,0 +1,729 @@
+{
+  "schemaVersion": "1.0",
+  "benchmark": "Open AI Music Model License & Weight-Provenance Audit Benchmark (2026)",
+  "source": "SunoPull Research (https://sunopull.com/about)",
+  "license_code": "PolyForm Noncommercial 1.0.0 (https://polyformproject.org/licenses/noncommercial/1.0.0/)",
+  "license_data": "CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/)",
+  "disclaimer": "Engineering audit, not legal advice. Digests are first-hand API retrievals; config hashes computed over exact fetched bytes.",
+  "generated": "2026-12-27T03:37:40+00:00",
+  "method": "Hugging Face Hub tree API (git-lfs object digests, sha256) for weight manifests; direct byte fetch of config.json blobs; no weight files downloaded.",
+  "repos": {
+    "official": {
+      "id": "ACE-Music/ACE-Music-V1-Flash",
+      "apiUrl": "https://huggingface.co/api/models/ACE-Music/ACE-Music-V1-Flash/tree/main?recursive=true",
+      "fileCount": 85,
+      "lfsTotalBytes": 26681064437,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 2182,
+          "lfs": false
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 14145,
+          "lfs": false
+        },
+        {
+          "path": "LICENSE-APACHE-2.0.txt",
+          "bytes": 11358,
+          "lfs": false
+        },
+        {
+          "path": "README.md",
+          "bytes": 12464,
+          "lfs": false
+        },
+        {
+          "path": "assets/aa-vocal-leaderboard.png",
+          "bytes": 237632,
+          "lfs": true,
+          "sha256": "75c62228d94f48a931ad4ff3a9a7346b650368a082d1936ca952d3856d4eb6ca"
+        },
+        {
+          "path": "assets/control.svg",
+          "bytes": 7272,
+          "lfs": false
+        },
+        {
+          "path": "assets/flash-logo.jpg",
+          "bytes": 152428,
+          "lfs": true,
+          "sha256": "c9a4493d34ffa942d6caaeb5beca7ef831994298298b7fd72983966ec2ef5c14"
+        },
+        {
+          "path": "assets/loop.svg",
+          "bytes": 7294,
+          "lfs": false
+        },
+        {
+          "path": "assets/overview.png",
+          "bytes": 133286,
+          "lfs": true,
+          "sha256": "2f6b9e0fa3106f8e2341678aa4e50cf39cd5c088e00fea98254d1b07377b2ddb"
+        },
+        {
+          "path": "assets/pipeline.svg",
+          "bytes": 6795,
+          "lfs": false
+        },
+        {
+          "path": "assets/quality.svg",
+          "bytes": 7476,
+          "lfs": false
+        },
+        {
+          "path": "config.json",
+          "bytes": 1304,
+          "lfs": false
+        },
+        {
+          "path": "decoder/config.json",
+          "bytes": 144,
+          "lfs": false
+        },
+        {
+          "path": "decoder/weights.safetensors",
+          "bytes": 724341928,
+          "lfs": true,
+          "sha256": "e36eb8810b8eb80ab82de01996c911a3633eeb4b7ddb0c54c7ca469219790d77"
+        },
+        {
+          "path": "dit/config.json",
+          "bytes": 2580,
+          "lfs": false
+        },
+        {
+          "path": "dit/tokenizer/merges.txt",
+          "bytes": 3353259,
+          "lfs": false
+        },
+        {
+          "path": "dit/tokenizer/tokenizer.json",
+          "bytes": 12807982,
+          "lfs": true,
+          "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+        },
+        {
+          "path": "dit/tokenizer/tokenizer_config.json",
+          "bytes": 16709,
+          "lfs": false
+        },
+        {
+          "path": "dit/tokenizer/vocab.json",
+          "bytes": 6722759,
+          "lfs": false
+        },
+        {
+          "path": "dit/weights.safetensors",
+          "bytes": 5875962576,
+          "lfs": true,
+          "sha256": "338b34787ac0dd4b35310de62f6025bd0a1fd4a33e89daf0aa602cc2f1252db9"
+        },
+        {
+          "path": "drafter/config.json",
+          "bytes": 1433,
+          "lfs": false
+        },
+        {
+          "path": "drafter/model.safetensors",
+          "bytes": 3112621250,
+          "lfs": true,
+          "sha256": "7e7eb20cabb49896bba6128b68b96dc05a51d9af68e14969dcb048421e135ed9"
+        },
+        {
+          "path": "lm-fp8/chat_template.jinja",
+          "bytes": 7755,
+          "lfs": false
+        },
+        {
+          "path": "lm-fp8/config.json",
+          "bytes": 3696,
+          "lfs": false
+        },
+        {
+          "path": "lm-fp8/loop/config.json",
+          "bytes": 105,
+          "lfs": false
+        },
+        {
+          "path": "lm-fp8/loop/weights.safetensors",
+          "bytes": 8397032,
+          "lfs": true,
+          "sha256": "c89242cc2f040dc5c845f7c200cc2eb699a5158362968727b1d09ee0beb42c75"
+        },
+        {
+          "path": "lm-fp8/model.safetensors",
+          "bytes": 2526509664,
+          "lfs": true,
+          "sha256": "5b579816eb6d389533a14d0a2531f2aeb51946d75b544b4d386a96e862d2810c"
+        },
+        {
+          "path": "lm-fp8/preprocessor_config.json",
+          "bytes": 390,
+          "lfs": false
+        },
+        {
+          "path": "lm-fp8/processor_config.json",
+          "bytes": 1192,
+          "lfs": false
+        },
+        {
+          "path": "lm-fp8/tokenizer.json",
+          "bytes": 26084173,
+          "lfs": true,
+          "sha256": "180dc437638af067d84fa6fc44cc14a0073785b6451684dd2a0c25115b4814e9"
+        },
+        {
+          "path": "lm-fp8/tokenizer_config.json",
+          "bytes": 1167,
+          "lfs": false
+        },
+        {
+          "path": "lm-int4/chat_template.jinja",
+          "bytes": 7755,
+          "lfs": false
+        },
+        {
+          "path": "lm-int4/config.json",
+          "bytes": 3745,
+          "lfs": false
+        },
+        {
+          "path": "lm-int4/loop/config.json",
+          "bytes": 105,
+          "lfs": false
+        },
+        {
+          "path": "lm-int4/loop/weights.safetensors",
+          "bytes": 8397032,
+          "lfs": true,
+          "sha256": "c89242cc2f040dc5c845f7c200cc2eb699a5158362968727b1d09ee0beb42c75"
+        },
+        {
+          "path": "lm-int4/model.safetensors",
+          "bytes": 1945159008,
+          "lfs": true,
+          "sha256": "042be39c216bf4915600b479dbe13a8541974a2c7d1b20ca90a88280400a145b"
+        },
+        {
+          "path": "lm-int4/preprocessor_config.json",
+          "bytes": 390,
+          "lfs": false
+        },
+        {
+          "path": "lm-int4/processor_config.json",
+          "bytes": 1192,
+          "lfs": false
+        },
+        {
+          "path": "lm-int4/tokenizer.json",
+          "bytes": 26084173,
+          "lfs": true,
+          "sha256": "180dc437638af067d84fa6fc44cc14a0073785b6451684dd2a0c25115b4814e9"
+        },
+        {
+          "path": "lm-int4/tokenizer_config.json",
+          "bytes": 1167,
+          "lfs": false
+        },
+        {
+          "path": "lm-int8/chat_template.jinja",
+          "bytes": 7755,
+          "lfs": false
+        },
+        {
+          "path": "lm-int8/config.json",
+          "bytes": 3736,
+          "lfs": false
+        },
+        {
+          "path": "lm-int8/loop/config.json",
+          "bytes": 105,
+          "lfs": false
+        },
+        {
+          "path": "lm-int8/loop/weights.safetensors",
+          "bytes": 8397032,
+          "lfs": true,
+          "sha256": "c89242cc2f040dc5c845f7c200cc2eb699a5158362968727b1d09ee0beb42c75"
+        },
+        {
+          "path": "lm-int8/model.safetensors",
+          "bytes": 2610043320,
+          "lfs": true,
+          "sha256": "134bdb975ccb47ed6bef75d2933a0d51510392d006e2f690111715b5e314763b"
+        },
+        {
+          "path": "lm-int8/preprocessor_config.json",
+          "bytes": 390,
+          "lfs": false
+        },
+        {
+          "path": "lm-int8/processor_config.json",
+          "bytes": 1192,
+          "lfs": false
+        },
+        {
+          "path": "lm-int8/tokenizer.json",
+          "bytes": 26084173,
+          "lfs": true,
+          "sha256": "180dc437638af067d84fa6fc44cc14a0073785b6451684dd2a0c25115b4814e9"
+        },
+        {
+          "path": "lm-int8/tokenizer_config.json",
+          "bytes": 1167,
+          "lfs": false
+        },
+        {
+          "path": "lm-mlx-4bit/chat_template.jinja",
+          "bytes": 7755,
+          "lfs": false
+        },
+        {
+          "path": "lm-mlx-4bit/config.json",
+          "bytes": 3094,
+          "lfs": false
+        },
+        {
+          "path": "lm-mlx-4bit/loop/config.json",
+          "bytes": 105,
+          "lfs": false
+        },
+        {
+          "path": "lm-mlx-4bit/loop/weights.safetensors",
+          "bytes": 8397032,
+          "lfs": true,
+          "sha256": "c89242cc2f040dc5c845f7c200cc2eb699a5158362968727b1d09ee0beb42c75"
+        },
+        {
+          "path": "lm-mlx-4bit/model.safetensors",
+          "bytes": 1096873622,
+          "lfs": true,
+          "sha256": "c5386ed0a8bc4a2d5dc6861d1d1088c7c350e69e58c2ae2fc2b191955b683208"
+        },
+        {
+          "path": "lm-mlx-4bit/preprocessor_config.json",
+          "bytes": 390,
+          "lfs": false
+        },
+        {
+          "path": "lm-mlx-4bit/processor_config.json",
+          "bytes": 1192,
+          "lfs": false
+        },
+        {
+          "path": "lm-mlx-4bit/tokenizer.json",
+          "bytes": 26084173,
+          "lfs": true,
+          "sha256": "180dc437638af067d84fa6fc44cc14a0073785b6451684dd2a0c25115b4814e9"
+        },
+        {
+          "path": "lm-mlx-4bit/tokenizer_config.json",
+          "bytes": 1167,
+          "lfs": false
+        },
+        {
+          "path": "lm-mlx-8bit/chat_template.jinja",
+          "bytes": 7755,
+          "lfs": false
+        },
+        {
+          "path": "lm-mlx-8bit/config.json",
+          "bytes": 3094,
+          "lfs": false
+        },
+        {
+          "path": "lm-mlx-8bit/loop/config.json",
+          "bytes": 105,
+          "lfs": false
+        },
+        {
+          "path": "lm-mlx-8bit/loop/weights.safetensors",
+          "bytes": 8397032,
+          "lfs": true,
+          "sha256": "c89242cc2f040dc5c845f7c200cc2eb699a5158362968727b1d09ee0beb42c75"
+        },
+        {
+          "path": "lm-mlx-8bit/model.safetensors",
+          "bytes": 2070818346,
+          "lfs": true,
+          "sha256": "e51284d92d3003272c0e95139ed108e60852ab465df94ccf96734225ef5fc3f3"
+        },
+        {
+          "path": "lm-mlx-8bit/preprocessor_config.json",
+          "bytes": 390,
+          "lfs": false
+        },
+        {
+          "path": "lm-mlx-8bit/processor_config.json",
+          "bytes": 1192,
+          "lfs": false
+        },
+        {
+          "path": "lm-mlx-8bit/tokenizer.json",
+          "bytes": 26084173,
+          "lfs": true,
+          "sha256": "180dc437638af067d84fa6fc44cc14a0073785b6451684dd2a0c25115b4814e9"
+        },
+        {
+          "path": "lm-mlx-8bit/tokenizer_config.json",
+          "bytes": 1167,
+          "lfs": false
+        },
+        {
+          "path": "lm-mxfp8/chat_template.jinja",
+          "bytes": 7755,
+          "lfs": false
+        },
+        {
+          "path": "lm-mxfp8/config.json",
+          "bytes": 4163,
+          "lfs": false
+        },
+        {
+          "path": "lm-mxfp8/loop/config.json",
+          "bytes": 105,
+          "lfs": false
+        },
+        {
+          "path": "lm-mxfp8/loop/weights.safetensors",
+          "bytes": 8397032,
+          "lfs": true,
+          "sha256": "c89242cc2f040dc5c845f7c200cc2eb699a5158362968727b1d09ee0beb42c75"
+        },
+        {
+          "path": "lm-mxfp8/model.safetensors",
+          "bytes": 2567120536,
+          "lfs": true,
+          "sha256": "11c1f5413a8680534735f02e0740691b67f95e6ffb66cda1c794086f662bb8cf"
+        },
+        {
+          "path": "lm-mxfp8/preprocessor_config.json",
+          "bytes": 390,
+          "lfs": false
+        },
+        {
+          "path": "lm-mxfp8/processor_config.json",
+          "bytes": 1192,
+          "lfs": false
+        },
+        {
+          "path": "lm-mxfp8/tokenizer.json",
+          "bytes": 26084173,
+          "lfs": true,
+          "sha256": "180dc437638af067d84fa6fc44cc14a0073785b6451684dd2a0c25115b4814e9"
+        },
+        {
+          "path": "lm-mxfp8/tokenizer_config.json",
+          "bytes": 1167,
+          "lfs": false
+        },
+        {
+          "path": "lm/chat_template.jinja",
+          "bytes": 7755,
+          "lfs": false
+        },
+        {
+          "path": "lm/config.json",
+          "bytes": 2671,
+          "lfs": false
+        },
+        {
+          "path": "lm/loop/config.json",
+          "bytes": 105,
+          "lfs": false
+        },
+        {
+          "path": "lm/loop/weights.safetensors",
+          "bytes": 8397032,
+          "lfs": true,
+          "sha256": "c89242cc2f040dc5c845f7c200cc2eb699a5158362968727b1d09ee0beb42c75"
+        },
+        {
+          "path": "lm/model.safetensors",
+          "bytes": 3896914424,
+          "lfs": true,
+          "sha256": "f0349b60748138c2fb4cfade8c14ef9bfb6cb42336664b50470fef64fd213f88"
+        },
+        {
+          "path": "lm/preprocessor_config.json",
+          "bytes": 390,
+          "lfs": false
+        },
+        {
+          "path": "lm/processor_config.json",
+          "bytes": 1192,
+          "lfs": false
+        },
+        {
+          "path": "lm/tokenizer.json",
+          "bytes": 26084173,
+          "lfs": true,
+          "sha256": "180dc437638af067d84fa6fc44cc14a0073785b6451684dd2a0c25115b4814e9"
+        },
+        {
+          "path": "lm/tokenizer_config.json",
+          "bytes": 1167,
+          "lfs": false
+        }
+      ],
+      "config": {
+        "path": "config.json",
+        "bytes": 1304,
+        "sha256": "5b421ab6ad6abcdfa6ca82b9025d7fb8e2492f9b3cc0650544e4cea8ea639c6c"
+      }
+    },
+    "gguf_mirror": {
+      "id": "audio-cpp/ACE-Music-V1-Flash-GGUF",
+      "apiUrl": "https://huggingface.co/api/models/audio-cpp/ACE-Music-V1-Flash-GGUF/tree/main?recursive=true",
+      "fileCount": 14,
+      "lfsTotalBytes": 22010381392,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 1996,
+          "lfs": false
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 14145,
+          "lfs": false
+        },
+        {
+          "path": "LICENSE-py3langid",
+          "bytes": 1676,
+          "lfs": false
+        },
+        {
+          "path": "NOTICE",
+          "bytes": 686,
+          "lfs": false
+        },
+        {
+          "path": "README.md",
+          "bytes": 10526,
+          "lfs": false
+        },
+        {
+          "path": "ace-music-v1-flash-f16.gguf",
+          "bytes": 10301631456,
+          "lfs": true,
+          "sha256": "b6cc18103fd0ab6292abfed3390697f4767b4ee9f6d897f8ad54a9d85cccfb92"
+        },
+        {
+          "path": "ace-music-v1-flash-q4_0.gguf",
+          "bytes": 4889680864,
+          "lfs": true,
+          "sha256": "f29daa96bcb624b4961ce24b92797cf33638bbb04cc28f921211d90a0b63a942"
+        },
+        {
+          "path": "ace-music-v1-flash-q8_0.gguf",
+          "bytes": 6772988896,
+          "lfs": true,
+          "sha256": "3b4269826d5229b4a7dfa0dabc31fed0a88217a99372372e7e0062f343fba2c6"
+        },
+        {
+          "path": "demos/light-beside-the-water-f16.wav",
+          "bytes": 17280044,
+          "lfs": true,
+          "sha256": "c5ffc7e64840886a78d99230147a7e09ecafd9f3d42e5b9f8d6ee0eb7f8223e6"
+        },
+        {
+          "path": "demos/light-beside-the-water-lyrics.txt",
+          "bytes": 1184,
+          "lfs": false
+        },
+        {
+          "path": "demos/light-beside-the-water-q4_0-30s.wav",
+          "bytes": 5760044,
+          "lfs": true,
+          "sha256": "812cabb40d4cee4c227eb9904ebaa473918598870343c1c4f74c8445767d2265"
+        },
+        {
+          "path": "demos/light-beside-the-water-q4_0-lyrics.txt",
+          "bytes": 297,
+          "lfs": false
+        },
+        {
+          "path": "demos/light-beside-the-water-q8.wav",
+          "bytes": 17280044,
+          "lfs": true,
+          "sha256": "01e9ca59db70b9cbd21da6cd3ec2aa6ba9d448337849e85597fc2c1e7ce7ef35"
+        },
+        {
+          "path": "demos/piano-trio-q8.wav",
+          "bytes": 5760044,
+          "lfs": true,
+          "sha256": "768da50b23a38ba82ceff765aa18076841a4f6010820ec91a7c47b14e3fd711c"
+        }
+      ],
+      "config": {
+        "path": "config.json",
+        "error": "fetch failed: HTTP Error 404: Not Found"
+      }
+    },
+    "yue2_official": {
+      "id": "m-a-p/YuE2-3B",
+      "apiUrl": "https://huggingface.co/api/models/m-a-p/YuE2-3B/tree/main?recursive=true",
+      "fileCount": 28,
+      "lfsTotalBytes": 7292810528,
+      "files": [
+        {
+          "path": ".gitattributes",
+          "bytes": 2134,
+          "lfs": false
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 20309,
+          "lfs": false
+        },
+        {
+          "path": "README.md",
+          "bytes": 21898,
+          "lfs": false
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "bytes": 793,
+          "lfs": false
+        },
+        {
+          "path": "assets/architecture.png",
+          "bytes": 407643,
+          "lfs": true,
+          "sha256": "53345d556ec1762dc7071b76ab0d79518c8cdf52bbf48ad434c3c34926ff74a3"
+        },
+        {
+          "path": "assets/audio/auld-lang-syne-jazz-funk-cover.mp3",
+          "bytes": 4559660,
+          "lfs": true,
+          "sha256": "2920e32d6723181da2b26b766b11b34c78f162417229f7394a90a06d2db50141"
+        },
+        {
+          "path": "assets/audio/cyber-metal.mp3",
+          "bytes": 7215020,
+          "lfs": true,
+          "sha256": "997171848c1fbabeece4885877dd4aa62374576042392e0583ba64b038c4af48"
+        },
+        {
+          "path": "assets/audio/examples.json",
+          "bytes": 4432,
+          "lfs": false
+        },
+        {
+          "path": "assets/audio/jingle-bells-heavy-metal-cover.mp3",
+          "bytes": 1657196,
+          "lfs": true,
+          "sha256": "44d15f0e04949207f44bbaf07c392012fbae84a1e4d89f44e4b055a0c21fa845"
+        },
+        {
+          "path": "assets/audio/passion.mp3",
+          "bytes": 5633900,
+          "lfs": true,
+          "sha256": "87fec41a160e430cfde543be76e1da81f7442ff3e0aca09455cf8fea9048cc63"
+        },
+        {
+          "path": "assets/audio/tonight-awake.mp3",
+          "bytes": 4885100,
+          "lfs": true,
+          "sha256": "54f642933f796e4244f0a308d3d0603c09b4d87f04e0bc42fbcbb9df0bffbcf9"
+        },
+        {
+          "path": "assets/audio/zuixuan-ballad-cover.mp3",
+          "bytes": 6838316,
+          "lfs": true,
+          "sha256": "fbd0cc2131924fee15c8f5e7519c577f8cd53005302508cc9d959461d31b935f"
+        },
+        {
+          "path": "assets/figure1.pdf",
+          "bytes": 31395,
+          "lfs": false
+        },
+        {
+          "path": "assets/figure1.png",
+          "bytes": 172053,
+          "lfs": true,
+          "sha256": "0f7e859bfee94eb456a1c38650eb6474568721356349ef490ac4a7e8bc49c68f"
+        },
+        {
+          "path": "assets/figure1.svg",
+          "bytes": 144767,
+          "lfs": false
+        },
+        {
+          "path": "assets/logo.png",
+          "bytes": 14085,
+          "lfs": false
+        },
+        {
+          "path": "config.json",
+          "bytes": 959,
+          "lfs": false
+        },
+        {
+          "path": "examples/tonight-awake.json",
+          "bytes": 1734,
+          "lfs": false
+        },
+        {
+          "path": "generation_config.json",
+          "bytes": 204,
+          "lfs": false
+        },
+        {
+          "path": "licenses/SnakeBeta-NVIDIA-MIT.txt",
+          "bytes": 1076,
+          "lfs": false
+        },
+        {
+          "path": "licenses/stable-audio-tools-MIT.txt",
+          "bytes": 1069,
+          "lfs": false
+        },
+        {
+          "path": "model.safetensors",
+          "bytes": 7261441640,
+          "lfs": true,
+          "sha256": "1d55c42c1a9875c34f5d736e15078449992b044e807ce2a138e6cf289a1e59e9"
+        },
+        {
+          "path": "modeling_yue2.py",
+          "bytes": 32983,
+          "lfs": false
+        },
+        {
+          "path": "qwen.tiktoken",
+          "bytes": 2561218,
+          "lfs": false
+        },
+        {
+          "path": "weights_manifest.json",
+          "bytes": 179,
+          "lfs": false
+        },
+        {
+          "path": "yue2_generation_config.json",
+          "bytes": 466,
+          "lfs": false
+        },
+        {
+          "path": "yue2_infer-0.1.3-py3-none-any.whl",
+          "bytes": 60853,
+          "lfs": false
+        },
+        {
+          "path": "yue2_infer-0.1.5-py3-none-any.whl",
+          "bytes": 66117,
+          "lfs": false
+        }
+      ],
+      "config": {
+        "path": "config.json",
+        "bytes": 959,
+        "sha256": "ad3477bbef890bf98ae196c1e4b44779494a6231c4ab66f32708eabadf265329"
+      }
+    }
+  }
+}

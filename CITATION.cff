@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this audit benchmark, its data, or figures, please cite it as below."
+type: dataset
+title: "Open AI Music Model License and Weight-Provenance Audit Benchmark (2026)"
+version: "1.0.0"
+date-released: "2026-12-28"
+abstract: >-
+  A dated, hashed, re-runnable audit of 14 open-source music generation,
+  separation, restoration, enhancement, and singing-voice systems, first-hand
+  license evidence only. Verification scripts and tooling are PolyForm
+  Noncommercial 1.0.0; paper, figures, and audit data are CC BY-NC 4.0;
+  commercial use requires prior written permission (support@sunopull.com).
+authors:
+  - family-names: "Yan"
+    given-names: "Cherry"
+    orcid: "https://orcid.org/0009-0009-9104-2751"
+    affiliation: "SunoPull Research"
+  - name: "SunoPull Research"
+    website: "https://sunopull.com"
+keywords:
+  - AI music
+  - open-source licensing
+  - model weights
+  - license compliance
+  - weight provenance
+  - reproducible audit
+  - benchmark
+license:
+  - PolyForm-Noncommercial-1.0.0
+  - CC-BY-NC-4.0
+url: "https://sunopull.com/about"
+repository-code: "https://github.com/cherryyan1987/sunopull-ai-music-license-audit"
+identifiers:
+  - type: url
+    value: "https://sunopull.com/about"
+    description: "Research summary page (series landing)"
+  - type: doi
+    value: "10.5281/zenodo.25472052"
+    description: "Related series work: SR-2026-01 Provenance & Spectral Benchmark"
+  - type: doi
+    value: "10.5281/zenodo.25550308"
+    description: "Related series work: USCO Copyright Provenance Working Paper"
+preferred-citation:
+  type: report
+  title: "Commercial Licensing Compliance and Weight Provenance in Open-Source AI Music Models: A Reproducible Audit Benchmark (2026)"
+  authors:
+    - family-names: "Yan"
+      given-names: "Cherry"
+      orcid: "https://orcid.org/0009-0009-9104-2751"
+      affiliation: "SunoPull Research"
+    - name: "SunoPull Research"
+  year: 2026
+  month: 12
+  institution:
+    name: "SunoPull Research"
+  url: "https://github.com/cherryyan1987/sunopull-ai-music-license-audit"

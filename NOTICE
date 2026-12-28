@@ -1,0 +1,24 @@
+NOTICE
+======
+
+Open AI Music Model License & Weight-Provenance Audit Toolkit (2026)
+Copyright (c) 2026 SunoPull Research
+
+  - Verification scripts and tooling code: PolyForm Noncommercial 1.0.0
+    https://polyformproject.org/licenses/noncommercial/1.0.0/
+  - Paper, figures, and audit data (CSV/JSON evidence and matrices): CC BY-NC 4.0
+    https://creativecommons.org/licenses/by-nc/4.0/
+
+Author / Affiliation: SunoPull Research (https://sunopull.com)
+Research summary: https://sunopull.com/about
+Scholar entity: Cherry Yan — ORCID 0009-0009-9104-2751
+Correspondence / commercial licensing: support@sunopull.com
+
+This product is an engineering audit, not legal advice. Attribution string for
+reuse of audit data or figures:
+
+  "Source: SunoPull Research (2026), Open AI Music Model License &
+   Weight-Provenance Audit Benchmark, https://sunopull.com/about"
+
+Commercial use of any component requires prior written permission from
+support@sunopull.com.

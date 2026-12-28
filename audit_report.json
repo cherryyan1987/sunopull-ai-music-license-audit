@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0",
+  "benchmark": "Open AI Music Model License & Weight-Provenance Audit Benchmark (2026)",
+  "source": "SunoPull Research (https://sunopull.com/about)",
+  "license_code": "PolyForm Noncommercial 1.0.0 (https://polyformproject.org/licenses/noncommercial/1.0.0/)",
+  "license_data": "CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/)",
+  "disclaimer": "Engineering audit, not legal advice.",
+  "generated": "2026-12-28T03:23:11+00:00",
+  "matrixPath": "data/license_provenance_matrix.csv",
+  "evidenceDir": "evidence/licenses",
+  "matrixEntries": 14,
+  "verdicts": {
+    "Conditional": 2,
+    "Permissive-Dual": 5,
+    "Bifurcated-NC": 1,
+    "NC-Dual": 1,
+    "Bifurcated-NC (weight side)": 1,
+    "Permissive-with-component-exception": 1,
+    "Bifurcated-NC-SA": 1,
+    "Unverified-No-License": 1,
+    "Mixed-Copyleft-Risk": 1
+  },
+  "summary": {
+    "systems": 14,
+    "codeWeightDivergent": {
+      "yes": 6,
+      "no": 7,
+      "unknown": 1
+    },
+    "weightNonCommercial": {
+      "yes": 4,
+      "no": 8,
+      "unknown": 2
+    }
+  },
+  "evidenceFiles": {
+    "ACE-Music-V1-Flash-Community-License_2026-12-27.txt": {
+      "bytes": 14145,
+      "sha256": "a1a67b8bb86ac2b13a203a5029acf119c79b72f6e7c8715d848d5fe1316a4f16"
+    },
+    "Apollo-LICENSE_2026-12-27.txt": {
+      "bytes": 13962,
+      "sha256": "eb8364a4474d5b6e207f3800c75b04070dde1f4ea9c210c38cd836f7a3f24203"
+    },
+    "DeFormer-LICENSE_2026-12-27.txt": {
+      "bytes": 19337,
+      "sha256": "1b0556efdc7e72b17b706c041002c6cdc1e0aa257f5e5676ea0f887b2f0854ec"
+    },
+    "HarmoChrono-WEIGHTS_LICENSE_2026-12-27.md": {
+      "bytes": 1552,
+      "sha256": "2e34f734668b52bbd32b02898a543994a9595e172978e5e93c3c3a95917d0ace"
+    },
+    "PolyForm-Noncommercial-1.0.0.txt": {
+      "bytes": 4563,
+      "sha256": "ffcca38841adb694b6f380647e15f17c446a4d1656fed51a1e2041d064c94cc8"
+    },
+    "apollo_hf_model_api.json": {
+      "bytes": 1451,
+      "sha256": "d1455b4508042e0a57a4d694063affc48f1efa63a90f4baffd83d652f5266799"
+    },
+    "apollo_hf_readme.md": {
+      "bytes": 5415,
+      "sha256": "8b2eec42cf8506cea889814890a28b127edd479c0effe4389860aa64d2bc1c02"
+    },
+    "apollo_hf_tree_main.json": {
+      "bytes": 498,
+      "sha256": "1fde1df8ae065b63fd4ffa6930a79ebfa155fcd04a5fb052c054a2307d96a6db"
+    }
+  }
+}
