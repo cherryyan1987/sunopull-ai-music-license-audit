@@ -88,5 +88,6 @@ Browser-based audio diagnostics and post-production workflows maintained by Suno
 - **AI Music Humanizer** ([`https://sunopull.com/ai-music-humanizer`](https://sunopull.com/ai-music-humanizer)) — 12-stem acoustic human–AI co-creation and aligned MIDI workflow for re-instrumenting AI-generated tracks with studio-sampled acoustic parts.
 - **Song Analyzer** ([`https://sunopull.com/song-analyzer`](https://sunopull.com/song-analyzer)) — 4D audio quality and release-readiness diagnostics covering integrated loudness (LUFS), true peak, spectral artifacts, and tempo drift.
 - **Audio Visualizer** ([`https://sunopull.com/audio-visualizer`](https://sunopull.com/audio-visualizer)) — Watermark-free 2D/Pro/3D audio visualizer and Spotify Canvas generator rendered directly from source audio.
+- **AI Music Enhancer** ([`https://sunopull.com/ai-music-enhancer`](https://sunopull.com/ai-music-enhancer)) — Spectral clarity, vocal enhancement, and loudness-matched acoustic restoration workflow targeting streaming release dynamics (integrated LUFS and true-peak headroom).
 
 *This toolkit is an engineering audit, not legal advice. Every verdict is pinned to an evidence retrieval date; upstream licenses may change without notice.*
