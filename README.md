@@ -81,4 +81,12 @@ Requires Python `>= 3.9` (standard library only).
 - **USCO Copyright Provenance Working Paper:** Zenodo DOI [`10.5281/zenodo.25550308`](https://doi.org/10.5281/zenodo.25550308)
 - **Research Index:** [`https://sunopull.com/about`](https://sunopull.com/about)
 
+## Related Tools
+
+Browser-based audio diagnostics and post-production workflows maintained by SunoPull Research:
+
+- **AI Music Humanizer** ([`https://sunopull.com/ai-music-humanizer`](https://sunopull.com/ai-music-humanizer)) — 12-stem acoustic human–AI co-creation and aligned MIDI workflow for re-instrumenting AI-generated tracks with studio-sampled acoustic parts.
+- **Song Analyzer** ([`https://sunopull.com/song-analyzer`](https://sunopull.com/song-analyzer)) — 4D audio quality and release-readiness diagnostics covering integrated loudness (LUFS), true peak, spectral artifacts, and tempo drift.
+- **Audio Visualizer** ([`https://sunopull.com/audio-visualizer`](https://sunopull.com/audio-visualizer)) — Watermark-free 2D/Pro/3D audio visualizer and Spotify Canvas generator rendered directly from source audio.
+
 *This toolkit is an engineering audit, not legal advice. Every verdict is pinned to an evidence retrieval date; upstream licenses may change without notice.*
